@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>科目一备考图文提纲 - 在线版</title>
+  <style>
+    :root {
+      --ink: #17212b;
+      --muted: #5c6875;
+      --line: #dce2e8;
+      --paper: #ffffff;
+      --soft: #f6f8fb;
+      --blue: #225c9e;
+      --green: #18705d;
+      --red: #b13631;
+      --amber: #9c6819;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: #eef2f6;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+      line-height: 1.62;
+    }
+    main {
+      max-width: 1060px;
+      margin: 0 auto;
+      background: var(--paper);
+      min-height: 100vh;
+      padding: 42px 48px 64px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 34px;
+      letter-spacing: 0;
+    }
+    h2 {
+      margin: 38px 0 14px;
+      padding-top: 10px;
+      border-top: 2px solid var(--line);
+      font-size: 24px;
+    }
+    h3 {
+      margin: 24px 0 10px;
+      color: var(--blue);
+      font-size: 18px;
+    }
+    p { margin: 8px 0; }
+    ul, ol { padding-left: 22px; margin: 8px 0 16px; }
+    li { margin: 4px 0; }
+    .meta {
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+    .notice {
+      border-left: 5px solid var(--blue);
+      background: var(--soft);
+      padding: 14px 16px;
+      margin: 20px 0;
+      border-radius: 6px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin: 14px 0 20px;
+    }
+    .card {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 14px;
+      background: #fff;
+    }
+    .card h3 { margin-top: 0; }
+    .tag {
+      display: inline-block;
+      margin-right: 6px;
+      margin-bottom: 6px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: #eaf1f8;
+      color: #1d4f87;
+      font-size: 13px;
+      white-space: nowrap;
+    }
+    .danger { color: var(--red); font-weight: 700; }
+    .ok { color: var(--green); font-weight: 700; }
+    .warn { color: var(--amber); font-weight: 700; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0 20px;
+      font-size: 15px;
+    }
+    th, td {
+      border: 1px solid var(--line);
+      padding: 9px 10px;
+      vertical-align: top;
+    }
+    th {
+      background: #edf3f9;
+      text-align: left;
+    }
+    figure {
+      margin: 16px 0 26px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      overflow: hidden;
+      background: #fff;
+    }
+    figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    figcaption {
+      padding: 8px 12px;
+      color: var(--muted);
+      background: #f8fafc;
+      font-size: 14px;
+    }
+    .figgrid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .figgrid figure { margin: 0; }
+    .checklist li::marker { color: var(--blue); }
+    .small { color: var(--muted); font-size: 14px; }
+    a { color: #164f91; }
+    @media (max-width: 760px) {
+      main { padding: 26px 18px 42px; }
+      .grid, .figgrid { grid-template-columns: 1fr; }
+      h1 { font-size: 28px; }
+    }
+    @media print {
+      body { background: #fff; }
+      main { max-width: none; padding: 18mm; }
+      h2 { break-after: avoid; }
+      figure, .card, table { break-inside: avoid; }
+      a { color: inherit; text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <h1>科目一备考图文提纲</h1>
+  <p class="meta">根据本文件夹截图资料、B站「-阿c- 科目一3小时精髓课」公开视频信息、以及现行科目一考试范围整理。建议先用 HTML 阅读，考前打印时直接浏览器打印为 PDF。</p>
+
+  <div class="notice">
+    <p><strong>使用方法：</strong>这份提纲不是替代刷题，而是帮你把题库压成“考点地图”。先按模块背关键词，再用截图加深图像记忆，最后刷模拟题时把错题归回对应模块。</p>
+    <p class="small">法规题以当地驾考题库和交管最新发布为准。科目一内容范围可参考《机动车驾驶证申领和使用规定》关于科目一考试内容的规定；记分分值来自《道路交通安全违法行为记分管理办法》。</p>
+  </div>
+
+  <h2>一、考前路线</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>第一遍：看框架</h3>
+      <p>先把题库分成 6 块：记分罚款、驾驶证/机动车业务、速度车距、标志标线信号、道路通行、安全文明与事故处置。</p>
+      <p><span class="tag">目标</span>知道题目在考哪一类，不急着死背细枝末节。</p>
+    </div>
+    <div class="card">
+      <h3>第二遍：背数字</h3>
+      <p>集中背 1/3/6/9/12 分、20-200/200-500/200-2000 元、30日/90日/1年/3年/5年/终生、能见度限速限距。</p>
+      <p><span class="tag">目标</span>数字题不丢分。</p>
+    </div>
+    <div class="card">
+      <h3>第三遍：看图识别</h3>
+      <p>标志、标线、信号灯、交警手势、仪表灯，不要只看文字，要盯着图记“形状 + 颜色 + 动作”。</p>
+      <p><span class="tag">目标</span>图形题秒选。</p>
+    </div>
+    <div class="card">
+      <h3>第四遍：错题归因</h3>
+      <p>每套模拟题错题只做一件事：标记它属于哪一块。错得最多的模块，就是考前最后半小时复习模块。</p>
+      <p><span class="tag">目标</span>把错题变成复习顺序。</p>
+    </div>
+  </div>
+
+  <h2>二、全局资料总览</h2>
+  <figure>
+    <img src="contact_sheet.jpg" alt="本文件夹75张科目一截图总览">
+    <figcaption>本地截图总览：覆盖记分、罚款、时间、驾驶证业务、速度车距、标志标线、交警手势、仪表灯、安全驾驶等。</figcaption>
+  </figure>
+
+  <h2>三、记分题：先抓题眼</h2>
+  <p>记分题不要逐条硬背，先判断严重程度：<span class="danger">伪造、逃逸、酒醉、校车/客运/危化、高速倒逆穿越</span>通常更重；普通驾驶陋习、灯光会车、安全带头盔偏轻。</p>
+  <table>
+    <thead>
+      <tr><th>分值</th><th>优先记住的题眼</th><th>答题提醒</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>12分</td><td>酒后驾驶、事故逃逸但尚不构罪、伪造变造/使用他人证牌、校车/客运严重超员超速、高速倒车逆行穿越中央分隔带</td><td>看到“严重危害公共安全、主观恶性强”，优先往 12 分想。</td></tr>
+      <tr><td>9分</td><td>准驾不符、未悬挂机动车号牌、故意遮挡污损号牌、违法停车在高速/快速路、部分中型以上车辆严重超速</td><td>“牌证明显问题”和“高速快速路危险停车”很常见。</td></tr>
+      <tr><td>6分</td><td>闯红灯、占用应急车道、驾驶证暂扣期间驾驶、部分超速超载、未按规定避让校车</td><td>红灯、应急车道、暂扣期间开车是高频。</td></tr>
+      <tr><td>3分</td><td>不按规定超车/让行、拨打接听电话、普通道路逆行、未按规定安装号牌、未检验上路</td><td>“影响秩序但不算极端危险”的多在 3 分。</td></tr>
+      <tr><td>1分</td><td>不系安全带、不戴头盔、不按规定使用灯光、会车/载货长宽高轻微违规</td><td>轻微行为习惯题，别选太高。</td></tr>
+    </tbody>
+  </table>
+  <div class="figgrid">
+    <figure>
+      <img src="QQ_1780312875521.jpg" alt="1分关键词截图">
+      <figcaption>1分关键词：安全带、头盔、灯光等轻微高频项。</figcaption>
+    </figure>
+    <figure>
+      <img src="QQ_1780313070569.jpg" alt="3分关键词截图">
+      <figcaption>3分关键词：让行、电话、逆行、普通违法秩序题。</figcaption>
+    </figure>
+    <figure>
+      <img src="QQ_1780313267552.jpg" alt="6分关键词截图">
+      <figcaption>6分关键词：红灯、应急车道、暂扣驾驶等。</figcaption>
+    </figure>
+    <figure>
+      <img src="QQ_1780313419112.jpg" alt="9分关键词截图">
+      <figcaption>9分关键词：准驾不符、号牌、高速快速路重点风险。</figcaption>
+    </figure>
+  </div>
+
+  <h2>四、罚款与处罚：把数字分层</h2>
+  <p>罚款题先看金额区间，再看是否伴随扣证、拘留、吊销。考试里常用“轻微违法 20-200，证件/酒驾/逃逸/拼装报废等往高处走”的思路。</p>
+  <table>
+    <thead>
+      <tr><th>区间</th><th>常见题眼</th><th>速记</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>20-200元</td><td>普通违反道路通行规定、轻微灯光/停车/会车类</td><td>轻微秩序题，多看低区间。</td></tr>
+      <tr><td>200-500元</td><td>身体不适仍驾驶、逾期不审验仍驾驶、补领后继续使用原证等</td><td>和驾驶人状态、证件使用异常相关。</td></tr>
+      <tr><td>200-2000元</td><td>无证、吊销/暂扣期间驾驶、逃逸尚不构罪、超速严重、强迫驾驶、非法安装警报器标志灯具等</td><td>危险明显、管理对抗明显，往高区间。</td></tr>
+      <tr><td>500/2000元</td><td>饮酒后驾驶、再次饮酒驾驶、营运车酒驾等</td><td>酒驾题要同时看“暂扣、拘留、吊销、几年不得重考”。</td></tr>
+    </tbody>
+  </table>
+  <div class="figgrid">
+    <figure>
+      <img src="QQ_1780314350208.jpg" alt="20-200元罚款关键词">
+      <figcaption>20-200 元罚款关键词。</figcaption>
+    </figure>
+    <figure>
+      <img src="QQ_1780314553422.jpg" alt="200-500元罚款关键词">
+      <figcaption>200-500 元罚款关键词。</figcaption>
+    </figure>
+    <figure>
+      <img src="QQ_1780314616377.jpg" alt="200-2000元罚款关键词">
+      <figcaption>200-2000 元罚款关键词。</figcaption>
+    </figure>
+    <figure>
+      <img src="QQ_1780315038827.jpg" alt="酒驾吊销几年">
+      <figcaption>酒驾、醉驾、逃逸、吊销年限是考前必背数字。</figcaption>
+    </figure>
+  </div>
+
+  <h2>五、时间题：30日、90日、1年、3年、5年</h2>
+  <p>时间题最容易混。建议按“业务办理时间”和“处罚禁考时间”分开背。</p>
+  <table>
+    <thead>
+      <tr><th>数字</th><th>常见方向</th><th>记忆钩子</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>30日</td><td>驾驶证信息变化、机动车相关登记变更、审验/学习相关期限中常见</td><td>“日常变更，尽快办”。</td></tr>
+      <tr><td>90日</td><td>驾驶证期满换证通常可提前办理</td><td>“换证提前 90 天”。</td></tr>
+      <tr><td>1年</td><td>实习期、注销可恢复相关、部分增驾/准驾车型条件</td><td>“刚拿证先过一年”。</td></tr>
+      <tr><td>3年</td><td>撤销、毒驾/事故等部分限制常见</td><td>看到“撤销、欺骗贿赂”多留意 3 年。</td></tr>
+      <tr><td>5年</td><td>醉驾营运、严重违法后的重考限制中常见</td><td>和酒驾升级情形绑定。</td></tr>
+      <tr><td>终生</td><td>交通肇事逃逸构罪等极端情形</td><td>“逃逸构罪，终生禁驾”。</td></tr>
+    </tbody>
+  </table>
+  <div class="figgrid">
+    <figure>
+      <img src="QQ_1780315910944.jpg" alt="实习期">
+      <figcaption>实习期：重点看上高速陪同、记满分后果。</figcaption>
+    </figure>
+    <figure>
+      <img src="QQ_1780315987394.jpg" alt="时间相关">
+      <figcaption>时间相关：有效期、换证、审验、学习期限。</figcaption>
+    </figure>
+    <figure>
+      <img src="QQ_1780316230328.jpg" alt="机动车注册变更登记">
+      <figcaption>机动车注册、变更、转让、抵押、注销等业务题。</figcaption>
+    </figure>
+    <figure>
+      <img src="QQ_1780316446437.jpg" alt="满分教育">
+      <figcaption>满分教育：12分、24分、36分以上对应学习和考试加码。</figcaption>
+    </figure>
+  </div>
+
+  <h2>六、速度、车距、超员超载</h2>
+  <p>速度题重点不是背所有组合，而是先看道路类型：高速/城市快速路、普通公路、没有中心线、有中心线、恶劣天气、牵引/掉头/转弯/下陡坡等。</p>
+  <table>
+    <thead>
+      <tr><th>题型</th><th>判断顺序</th><th>常用记忆</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>超速扣分</td><td>先看车种，再看道路，再看超速比例</td><td>校车、中型以上客货、危化车通常更严。</td></tr>
+      <tr><td>超员扣分</td><td>营运客车/校车更严，普通小客车次之</td><td>“人越多、用途越公共，处罚越重”。</td></tr>
+      <tr><td>能见度限速</td><td>能见度越低，限速越低，跟车距离越大</td><td>常见口诀按截图背，考前反复看图。</td></tr>
+      <tr><td>普通道路限速</td><td>有无中心线、城市/公路、特殊路段</td><td>特殊路段、牵引、掉头、转弯、下坡通常不超 30。</td></tr>
+    </tbody>
+  </table>
+  <div class="figgrid">
+    <figure>
+      <img src="QQ_1780313778395.jpg" alt="9种超速扣分">
+      <figcaption>超速扣分：车种 + 道路 + 比例三步判断。</figcaption>
+    </figure>
+    <figure>
+      <img src="QQ_1780314000365.jpg" alt="7种超员扣分">
+      <figcaption>超员扣分：营运客车、校车、普通小客车分开记。</figcaption>
+    </figure>
+    <figure>
+      <img src="QQ_1780319982850.jpg" alt="能见度口诀">
+      <figcaption>高速能见度：数字题高频，最后一天必刷。</figcaption>
+    </figure>
+    <figure>
+      <img src="QQ_1780320138112.jpg" alt="高速公路行车速度">
+      <figcaption>高速行车速度：限速牌、车道速度、跟车距离一起看。</figcaption>
+    </figure>
+  </div>
+
+  <h2>七、标志、标线、信号灯、交警手势</h2>
+  <p>图形题要靠“视觉特征”做题：颜色、形状、箭头方向、手势朝向。不要只背名称。</p>
+  <table>
+    <thead>
+      <tr><th>类型</th><th>识别方法</th><th>易混点</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>警告标志</td><td>黄底黑边三角形居多</td><td>注意和施工、危险路段、动物/行人/儿童提示区分。</td></tr>
+      <tr><td>禁令标志</td><td>红圈、红杠、禁止/限制含义</td><td>“禁止通行”和“禁止驶入”别混；解除限速是灰黑斜杠。</td></tr>
+      <tr><td>指示标志</td><td>蓝底白图，告诉你必须/允许怎样走</td><td>直行、转弯、环岛、车道方向容易考图形细节。</td></tr>
+      <tr><td>指路标志</td><td>道路方向、地点、距离、服务区信息</td><td>高速、国省道、旅游区标志颜色要区分。</td></tr>
+      <tr><td>交警手势</td><td>看交警面向谁、哪只手、手掌方向</td><td>停止、直行、左/右转弯、变道、减速慢行最常考。</td></tr>
+    </tbody>
+  </table>
+  <div class="figgrid">
+    <figure>
+      <img src="QQ_1780320901821.jpg" alt="交警手势口诀">
+      <figcaption>交警手势口诀：先看脸朝向，再看手掌和摆动。</figcaption>
+    </figure>
+    <figure>
+      <img src="QQ_1780321547309.jpg" alt="禁令标志">
+      <figcaption>禁令标志：红圈红杠，限制和禁止类。</figcaption>
+    </figure>
+    <figure>
+      <img src="QQ_1780321683330.jpg" alt="警告标志">
+      <figcaption>警告标志：黄底三角，提醒危险。</figcaption>
+    </figure>
+    <figure>
+      <img src="QQ_1780322364544.jpg" alt="指路标志">
+      <figcaption>指路标志：地点、方向、道路编号、服务设施。</figcaption>
+    </figure>
+  </div>
+
+  <h2>八、道路通行与让行</h2>
+  <p>让行题尽量用安全原则做：转弯让直行，右方道路来车先行，支路让主路，辅路让主路，下坡让上坡，特殊车辆优先。题目问“应该怎么做”，优先选减速、观察、让行、停车确认。</p>
+  <ul class="checklist">
+    <li>路口：无信号灯时，先看标志标线；没有标志标线时，右方来车优先。</li>
+    <li>转弯：转弯机动车让直行车辆、行人优先。</li>
+    <li>会车：狭窄坡路一般下坡让上坡，但下坡车已到中途而上坡车未上坡时，上坡让下坡。</li>
+    <li>超车：左侧超越，提前开启转向灯，禁止在弯道、坡顶、桥梁、人行横道、交叉路口等危险地点超车。</li>
+    <li>掉头：有禁止掉头/左转标志标线、铁路道口、人行横道、桥梁、急弯、陡坡、隧道等通常不得掉头。</li>
+  </ul>
+  <div class="figgrid">
+    <figure>
+      <img src="QQ_1780317137962.jpg" alt="全年让行题">
+      <figcaption>让行总图：把“谁更需要保护、谁更危险”作为底层逻辑。</figcaption>
+    </figure>
+    <figure>
+      <img src="QQ_1780317728088.jpg" alt="超车">
+      <figcaption>超车题：先判断地点是否允许，再判断灯光和观察。</figcaption>
+    </figure>
+    <figure>
+      <img src="QQ_1780317870629.jpg" alt="禁止停车">
+      <figcaption>禁止停车/临停：站口、路口、桥隧、窄路、消防设施周边高频。</figcaption>
+    </figure>
+    <figure>
+      <img src="QQ_1780318793176.jpg" alt="避开特殊路上的坑">
+      <figcaption>特殊路段：铁路道口、隧道、急弯、陡坡、窄桥等以保守操作为主。</figcaption>
+    </figure>
+  </div>
+
+  <h2>九、安全文明、事故处置、仪表灯</h2>
+  <p>安全文明题的默认答案很朴素：<span class="ok">减速、观察、让行、靠右、保持距离、及时报警、保护现场、救助伤员</span>。明显激进的选项，例如抢行、猛打方向、急刹、加速通过，通常不选。</p>
+  <table>
+    <thead>
+      <tr><th>场景</th><th>优先动作</th><th>不要选</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>雨雪雾、夜间、山区</td><td>降低车速、增大车距、正确使用灯光</td><td>急转、急刹、加速、近光远光乱用。</td></tr>
+      <tr><td>爆胎、制动失灵</td><td>握稳方向，逐渐减速，利用发动机制动/驻车制动</td><td>紧急制动、猛打方向。</td></tr>
+      <tr><td>交通事故</td><td>保护现场、报警、救助伤员；轻微事故按规定撤离</td><td>逃离、私自移动重伤员、随意破坏现场。</td></tr>
+      <tr><td>仪表灯</td><td>红色多为危险/故障，黄色多为警示，蓝色常见远光灯</td><td>把安全提示灯当成可继续高速行驶。</td></tr>
+    </tbody>
+  </table>
+  <div class="figgrid">
+    <figure>
+      <img src="QQ_1780316622255.jpg" alt="危险驾驶交通肇事">
+      <figcaption>危险驾驶、交通肇事：判断是否犯罪、是否逃逸。</figcaption>
+    </figure>
+    <figure>
+      <img src="QQ_1780316913733.jpg" alt="怎样判断几年">
+      <figcaption>处罚年限判断：酒、醉、逃、构罪是核心分界。</figcaption>
+    </figure>
+    <figure>
+      <img src="QQ_1780320440852.jpg" alt="仪表灯">
+      <figcaption>仪表灯：红色危险、黄色警示、蓝色远光等。</figcaption>
+    </figure>
+    <figure>
+      <img src="QQ_1780321089140.jpg" alt="交警信号与标线">
+      <figcaption>信号灯、标线和道路标志要联动判断。</figcaption>
+    </figure>
+  </div>
+
+  <h2>十、考前 24 小时清单</h2>
+  <ol>
+    <li>先刷 2 套模拟题，记录错题模块，不要陷入随机刷题。</li>
+    <li>用本提纲复习错题最多的 2 个模块。</li>
+    <li>睡前只看三类图：记分/罚款数字表、交警手势、标志标线。</li>
+    <li>考试当天别追新资料，只看错题和本提纲的表格。</li>
+    <li>遇到不会题：先排除激进危险选项，再按“安全、守法、让行、减速”原则选。</li>
+  </ol>
+
+  <h2>资料来源</h2>
+  <ul>
+    <li>本文件夹内 75 张截图资料。</li>
+    <li>B站公开视频：<a href="https://www.bilibili.com/video/BV1Vj411t7ri/">科目一3小时精髓课〖2026最新〗 -阿c</a>。</li>
+    <li>中国政府网：<a href="https://www.gov.cn/zhengce/2021-12/27/content_5712880.htm">《道路交通安全违法行为记分管理办法》</a>。</li>
+    <li>中国政府网：<a href="https://www.gov.cn/gongbao/2025/issue_11866/202502/content_7004031.html">《机动车驾驶证申领和使用规定》修改决定及规定文本</a>。</li>
+  </ul>
+</main>
+</body>
+</html>
